@@ -1,0 +1,377 @@
+Lean verification, 14 December 2026
+
+Toolchain: leanprover/lean4:v4.19.0
+Compiler: Lean 4.19.0 (commit 6caaee842e94, Release)
+Operating system: Windows
+mathlib revision: c44e0c8ee63ca166450922a373c7409c5d26b00b
+
+Each source file was compiled in a fresh object directory, in dependency order, with
+  lean -j1 -DwarningAsError=true -o OUTPUT.olean MODULE.lean
+The Lake configuration typechecked with the same options. All 88 proof modules compiled with no warnings
+or errors. Files in build order, with exit codes and source SHA-256:
+
+1. lakefile.lean | exit 0 | 13796aaabf7dc49255893de933652e471501f4b5a7eca0baf82d3a3232fd8108
+2. Routing.lean | exit 0 | f9dab1dc10d47fec681b3e30a036b2a486c91b7241ba9d46932f7784769256aa
+3. TagRouting.lean | exit 0 | d3ac0d6466df7c464f6b3aa46f942283a328de51a69cc455b18a7be5e9a27660
+4. OneSets.lean | exit 0 | b3ae78e2abfca6d7b8bf5af9337076c77b817a0856d263fac58fb4e0a8f041c2
+5. Gates.lean | exit 0 | 2e4db6f7216211d1714094b74b217db94759bf00cdf46810e8efce21f42ee925
+6. Compiler.lean | exit 0 | ff58ee0e271afb203c95119d805d6153bf12e34f0fd53ff5d9528cfaaafc441b
+7. Cells.lean | exit 0 | b814b69ad620a6ca82aa180c0d1eca5bb29eeafccbbba3046411e395e222d5eb
+8. Layout.lean | exit 0 | 7901886bd1a39bf6c33bf6741dc2219c6989c63a22d254273c580ed002648ce3
+9. EdgeLogic.lean | exit 0 | c26fe616ae110b0e7d20b93c2281b26bd82c2e777d8722869dc083a23ecaf4ce
+10. TagFault.lean | exit 0 | 63e03e9f86d268af40bc15ddfafd263ef19b4324331cdeee7afd8d7511abd576
+11. TagProgram.lean | exit 0 | 33bbe64260942bcf2d568f8593687cc9b5516d073fb4a25bcea7a6cde06df0f9
+12. RouteProof.lean | exit 0 | aff0d0a2aab542678c369681f5ce44e7a8a892d571042769f68fda37aa44818f
+13. OneSafety.lean | exit 0 | 0178dd9b676ce34a893fc188f425eb0022e0d79da4a9900b21cfc321ab30a6e0
+14. Packing.lean | exit 0 | 53df4e2c3c0fe13eb0ff6e3a56086deef9379d997a40680eafac89d581d0096b
+15. PackingLayers.lean | exit 0 | 64e586938f6c5399e23da2cc6187434be4f0e393b79af388e366dfe9ea56ac97
+16. OneFamily.lean | exit 0 | 94fae65dab06831fa15e1d8d2100b0ab8a38a26578b6b5aafb734b49667662b1
+17. OneExec.lean | exit 0 | bfc28a8604e84039fe6391b3db5d5bd42dc00606cb4bfe570aec28068ba45ff5
+18. Memory.lean | exit 0 | 98b9afad21e6991ac2d34e068cb1f79e299ddc6b3c4835461649e2214d91842d
+19. Register.lean | exit 0 | 8cb95486ab588e023a32a8533be7f4c0b72f6871adf851f43a8550a3614ac273
+20. OneFixed.lean | exit 0 | 198015fbc96b23ea0706aab2169c7bfe2b307eda0b85083846d0b2e53bd29367
+21. MemoryAttack.lean | exit 0 | ccb59568ee9cfc96b021316bc2f5c1450da36999f4d34ce97d02e54d20f58ee6
+22. ResetLower.lean | exit 0 | 9d4488a4534cc40d692f42483f10440ef0dd9d1864cffd29bb70fabfcda481d3
+23. FlagLower.lean | exit 0 | a30957614737d8fa6f560313d5cb878b56afbbfdcd7c725b2f95f93ae520193d
+24. MemoryLower.lean | exit 0 | 9a35d4543e81ec88b9d6a4007eb2b887bbb21687e0d8d57e342e31f1762ae16a
+25. IsoCube.lean | exit 0 | 79e1dc433c5631f2f99a5313cdafff2f2222d20d26155c6bb379464027427523
+26. IsoProfile.lean | exit 0 | 7d363c29cddd78af790af7a805524a3b73cec6029cf2dfee042935419f69e3a0
+27. IsoRecurrence.lean | exit 0 | 7ba965dfa03f86501653bcf83aa9762d95dc3c3b39f7e62e3f330743966104f0
+28. Iso.lean | exit 0 | 5b965cff8badba540c1ee99eb5a555a7b4e0354a9fe2f0e2ce21208989b03b95
+29. MemoryUpper.lean | exit 0 | 42bf4e74389066b6f2222213838f1f49aa041f5c538b1b1f37f4adade1e27a86
+30. Capacity.lean | exit 0 | 5bcc1f65e6c0bc64510071788cba9a2efb9fc30a29be672c7e61fab39a76b978
+31. OneWidth.lean | exit 0 | 1ad5ea3f778c337eec4e0b9ec0946cbdf9f5c333b130bb690052fd27046b5189
+32. PackingVolume.lean | exit 0 | b1c3aa0380f30bcab1b779c16675ee62b7221abebbf0393d5e82632a22648532
+33. GrowthEntropy.lean | exit 0 | 78f60f25a7dd72c873597d748bf569e951a28b6cfe75e18c2d69fa850e692470
+34. CapacityUpper.lean | exit 0 | eee0add34b78166241549995119cc7799da498ed7b563032d2f70f73133c41d9
+35. Attainment.lean | exit 0 | a740e780b524db8b6fd237b3712067bc4449c410c34182947730eed0c32315d2
+36. GrowthRatio.lean | exit 0 | 49812cd00ced228e15027584e62e4530f6581f465eff939620df8d7086fe52ca
+37. GrowthSlotsLoss.lean | exit 0 | 83c1e37538f859cfa47ff998238531c40f864f1cf3a500773c91d924f78f311d
+38. GrowthSlots.lean | exit 0 | 856e44d498dfe1e7ff27cffb2e914aabbf71489315ba234d2863fa0ba5bd6ea3
+39. CapacityLimit.lean | exit 0 | 87de30aac54e105b632d46b298cbe1f6a8d6bf7991ad0a3d8223e40f39a84d27
+40. ExactCapacity.lean | exit 0 | dfc5ceda6b41774ae454939e2db4a4648e03de135ec045a235ff487901988772
+41. MultiRouteSets.lean | exit 0 | 29d730effde2eda2ab02b7ed7fde25d58295c3fed4d5951ae6dd41ffd6d564cc
+42. MultiRouteCube.lean | exit 0 | d9b7f5d2103234bee40ed9500583d72eb903578dd4e52075d95c37b46f978f42
+43. ThirtyTwo.lean | exit 0 | 8584b393f0edbc248ccb495c8c0305a891708dcc3d5cf5edaaeb2f0860c7abaa
+44. MultiRoute.lean | exit 0 | 19298e822a5b45eb91ae094f93f823c3c1925266d1c82e29085f7b5204467aa4
+45. FaultLayers.lean | exit 0 | 31bb220d5e351996e2e82f4abaf2606f141f532062ae33b5ad4b6382a3b3e877
+46. MultiGrade.lean | exit 0 | cade4420a22bec1084714c913b67cc3188a4745a9b731c9fa251db52706f7cc1
+47. MultiPhysicalWalk.lean | exit 0 | aa2e2983482781caf0bfd8ed96ee95da5d106543b85e8c62206b1fea00aecba4
+48. MultiStage.lean | exit 0 | 1adca0f51650859aced9e4e01f8e524445b8a344fd3826f7c6d5e7208b5414d2
+49. MultiPhysical.lean | exit 0 | 1b68dd8f74a65b56f1ecb4f97f6f8c3cece12a4c184f4efb55c62566a7798548
+50. MultiCircuit.lean | exit 0 | 67307cc8d52a0b291a8f65a6f6f8790cefa9c704316825f2d5ae57ffece7fabb
+51. MultiGrowthSlots.lean | exit 0 | fca889b38ca5e4d679008020817cd8dc2a9895e0482d3236b5473f0ccb75228c
+52. MultiGrowth.lean | exit 0 | 2cece832812a7b8a7ee362c0118cf7833079bd1830b20949396cb6594b8c8139
+53. Threshold.lean | exit 0 | 2af645b92c66961e7da3a738e6e7c8ac38b52b207f6b663344bfeed2f4894694
+54. Readout.lean | exit 0 | 510c34f561b018cea14e4210add393c82ecf6a8f4c03b79d02b0b94c37c18d13
+55. RepairProofs.lean | exit 0 | b93d186c8e77e3fceabf5fb9b51ef827cf83230afc391e2ec6e92af703c9db6f
+56. SweepBase.lean | exit 0 | 34cb96293de24685562b165ebfef5ce304246a0c2e33cae40711c0ac1bf66e4d
+57. SweepFrames.lean | exit 0 | a9b2cf65c9f09be83d8bf5073c05940f1552c9a2fc650c91fdb8a6bd6e7aa9b0
+58. SweepFree.lean | exit 0 | b13abafdf8a483a43d462cede306e98ffe346ce902b82ec0ffc1f3484d5a00b9
+59. SweepGrowthTags.lean | exit 0 | d6551e1cc83ae8c746aa1c746051afa215c9e01f3bc1801fa1a24c66c96b04a9
+60. SweepCount.lean | exit 0 | da4c3042b39ec8842485be36083a6956f31bb868c5dce182420a9d793f903fbb
+61. SweepClock.lean | exit 0 | 0b0d7e645a3ee07b0ebbd5a2157f3047c12497ebc426a41168283dd987820007
+62. SweepPaths.lean | exit 0 | 71ec6e1e400debd25c789355ea62350250d07cdcc696e35370048bc9e57e401b
+63. SweepPhysLayout.lean | exit 0 | 463b63381688691e2d3d778c9c990064b97dc616c89b827d3cd2775cfe91bed4
+64. SweepPhysWalk.lean | exit 0 | 6743791da7a0f7f3f7c80a5d05e3131ff18c368b0b19a78d4ec123d25d4efd03
+65. SweepPhysCells.lean | exit 0 | c206e192afd1cf9d4d96df1f0172e11ed22281fd1be692b499a90dfd1e6d562d
+66. SweepPhys.lean | exit 0 | 0df8344f777fcd1bd04e9624e9d633783d68c9166f1e7ac28b131df1409a4194
+67. SweepGrade.lean | exit 0 | 12e174d0743c175d7ff83f6e05c1d5b25ea5b3ac3a70ea0bc7ce36a020b5a184
+68. SweepStage.lean | exit 0 | dfd2bf05b818db6943ebd45d5eba3c40757197f0f8f4afd8a50d8e369d3ee0f9
+69. SweepRoute.lean | exit 0 | e83c9394808ab8d5051173c9506eb8dfda875e59bfcab288cd4e27765a856a26
+70. SweepCircuit.lean | exit 0 | eaa10e40e3797dac1e765b657c24045f8ee93dfbfe214f06121bb9d6d1b3c8f3
+71. SweepGrowthData.lean | exit 0 | cdf12434a360b1f71a08ebd0cf8be4a481db5a9d1f2b66d5e3d00689f2fecf83
+72. SweepGrowthRoom.lean | exit 0 | a3aee8f6977b67f1fda5cec1d2f44e054cc25ff1864acab713598716fd680766
+73. SweepUpperBase.lean | exit 0 | 75f219fd170a5d8026c893e82af11cf635df34aa25b754737a0adae54a0ef94f
+74. SweepGrowth.lean | exit 0 | 7ff1c9c31f0218201024c08bbcef39877725435554a89d86efdeae1afd0a5408
+75. SweepUpperCount.lean | exit 0 | c4e2b4ce1b8c29dbb0ad3ebe5c3ad3665f1ea9cbd2f49befa9090e33bc431268
+76. SweepUpperExpand.lean | exit 0 | 99ec9880d3be709a7ee76b3acac0537b92750933978c8d7714eeea980cc0f876
+77. SweepUpper.lean | exit 0 | ba850ecebfdd3cf6bedb971f72881fb98d9d9b7e4a5faed8cae5aee931ff95c6
+78. SweepExact.lean | exit 0 | 4557353e2b381d68e191306b04c9b9ecba34a08051627ddb6075f483ffc3ad7c
+79. SweepProofs.lean | exit 0 | 126d454611c1cb2088527198672cdadef1476626d999e57c71aef71c960a5458
+80. PaperReadout.lean | exit 0 | 3c24b9899d77311df54e963b284667098159181a11f843cbb3ca7ad10bacbf2f
+81. PaperCapacity.lean | exit 0 | bfebfafdb5fb1260c5855b8f0e227ff16c6faec5b8002240dee032effcc7aad4
+82. PaperCompiler.lean | exit 0 | afa3920c46c004abcc3aadf88fc1b2356dcf2541da49eb1d8b5151a7d071045a
+83. PaperDamage.lean | exit 0 | 926f3e41f36b1dad96b76c66db2409488b6f1a44c8ba71ec14b9f8f1085bff00
+84. PaperExpansion.lean | exit 0 | 033e4642c7315a39062f4e441ca3adf856470dea11de907886bc1aa5b076ed6a
+85. PaperFinite.lean | exit 0 | d4a236b448fa562499a77084337b8f147fdb6e1f9e4f9f65a0ceb0593a03384c
+86. PaperMoves.lean | exit 0 | 7da6f763c803a9bd63d41c9c3b4b26b56eb0946fbc5041a3d9bcec3ddfbeec6a
+87. PaperFreePaths.lean | exit 0 | 1ff64402f8621caad813852b92896ea0c394ae4473cee142026d03a189239404
+88. PaperTrimming.lean | exit 0 | 15543d4b0066b8d950c3f3e89759bd6331ef69363a5e78b6d7ef91886aa31527
+89. PaperProofs.lean | exit 0 | b17cb4fc25bf2a48ed67183e33b538ef14791a706f85a018fd3211c000d0a3d8
+
+Axiom audit: 48 distinct declarations reported by the three entry files. Each depends only on
+axioms among propext, Classical.choice and Quot.sound.
+
+PaperProofs.lean output (statements and axiom dependencies):
+
+Repair.paper_exact_capacity (b : ℕ) {r : ℕ} (hr : 0 < r) :
+  Filter.Tendsto (fun n => Repair.rate n (Repair.maxMessages n b r)) Filter.atTop
+      (nhds (if r < b then Repair.sweepCapacity b r else 0)) ∧
+    (b ≤ r → ∀ n ≥ max 1 b, Repair.maxMessages n b r = 1) ∧
+      (r < b →
+        (∃! a, 1 < a ∧ Repair.W b r a = 2 ^ b) ∧
+          ∀ (ρ : ℝ),
+            0 < ρ →
+              ρ < Repair.sweepCapacity b r → ∃ n₀, ∀ n ≥ n₀, ∃ M, Repair.FixedReaderStore n b r M ∧ ρ ≤ Repair.rate n M)
+Repair.FixedReaderStore.toFixedStore {n b r M : ℕ} (h : Repair.FixedReaderStore n b r M) : Repair.FixedStore n b r M
+Repair.sweep_achievable_with_fixed_reader {b r : ℕ} (hr : 0 < r) (hb : r < b) {ρ : ℝ}
+  (hρ : ρ < Repair.sweepCapacity b r) :
+  ∀ᶠ (n : ℕ) in Filter.atTop, ∃ M, Repair.FixedReaderStore n b r M ∧ ρ ≤ Repair.rate n M
+Repair.maxMessages_eq_one_of_flags_le_budget {n b r : ℕ} (hr : 0 < r) (hb : b ≤ r) (hn : b ≤ n) :
+  Repair.maxMessages n b r = 1
+Sweep.Family.readable_circuit {m b k l q lo hi r N : ℕ} {d : Fin N → Sweep.Data m b} (f : Sweep.Family d r)
+  (sz : Sweep.Sizes r k l q lo hi) (room : ∀ (i : Fin N), (d i).Room r k l q lo hi) :
+  Repair.FixedReaderStore (m + (b + k + l + q + 1)) b r N
+Repair.least_positive_limit_budget {r : ℕ} (hr : 0 < r) :
+  IsLeast {b | ∃ C, 0 < C ∧ Filter.Tendsto (fun n => Repair.rate n (Repair.maxMessages n b r)) Filter.atTop (nhds C)}
+    (r + 1)
+Repair.stores_iff_readable {D F M : Type} [DecidableEq D] [DecidableEq F] {r : ℕ} {p : ℕ → Repair.Gates (D ⊕ F)} :
+  Repair.Stores D F M r p ↔ Repair.Readable D F M r p
+Repair.Stores.common_support_bound {D F M : Type} [DecidableEq D] [DecidableEq F] [Finite M] {d b r : ℕ} (e : D ≃ Fin d)
+  (f : F ≃ Fin b) (hb : r < b) {p : ℕ → Repair.Gates (D ⊕ F)} (hStore : Repair.Stores D F M r p) :
+  ∃ s ≥ 1,
+    Nat.card M * s ≤ 2 ^ d ∧ ∑ i ∈ Finset.range (r + 1), b.choose i * Repair.minNeighbourhood d (r - i) s ≤ 2 ^ b * s
+Repair.firstCut_count {D F : Type} [DecidableEq D] [DecidableEq F] {d b r : ℕ} (e : D ≃ Fin d) (f : F ≃ Fin b)
+  (p : Repair.Gates (D ⊕ F)) (A B : Finset (RepairIso.Cube d))
+  (hclose :
+    ∀ x ∈ A,
+      ∀ (l : List (D ⊕ F)) (y : Repair.Bits (D ⊕ F)),
+        l.length ≤ r → Repair.Trace p (Repair.start fun j => x (e j)) l y → (fun i => Repair.retain y (e.symm i)) ∈ B) :
+  ∑ i ∈ Finset.range (r + 1), b.choose i * (RepairPacking.neighbourhood A (r - i)).card ≤ B.card * 2 ^ b
+Repair.eventually_minNeighbourhood_ratio {p : ℝ} (hp : 0 < p) (hh : p < 1 / 2) (j : ℕ) {ε : ℝ} (hε : 0 < ε) :
+  ∀ᶠ (d : ℕ) in Filter.atTop,
+    ∀ (s : ℕ),
+      1 ≤ s → s ≤ RepairPacking.volume d ⌊p * ↑d⌋₊ → ((1 - p) / p) ^ j - ε ≤ ↑(Repair.minNeighbourhood d j s) / ↑s
+Repair.neighbourhood_scaled_up_to {d k r : ℕ} {a : ℚ} (ha : 1 ≤ a) (hk : k + r ≤ d)
+  (hscale : a * ↑(RepairPacking.volume d (k + r)) ≤ ↑(RepairPacking.volume d (k + r + 1)))
+  (hcap : a ^ r * ↑(RepairPacking.volume d k) ≤ ↑(RepairPacking.volume d (k + r))) {A : Finset (RepairIso.Cube d)}
+  (hA : A.card ≤ RepairPacking.volume d k) (j : ℕ) (hj : j ≤ r) :
+  a ^ j * ↑A.card ≤ ↑(RepairPacking.neighbourhood A j).card
+Repair.first_cut_limsup {b r : ℕ} (hr : 0 < r) (hb : r < b) :
+  Filter.limsup (fun n => Repair.rate n (Repair.maxMessages n b r)) Filter.atTop ≤ Repair.sweepCapacity b r
+RepairPacking.simultaneous_trimming {p R : ℝ} (hp : 0 < p) (hh : p < 1 / 2) (hR : 0 < R)
+  (hrate : R < Repair.sweepRate p) (U Δ : ℕ) :
+  ∃ loss,
+    Filter.Tendsto loss Filter.atTop (nhds 0) ∧
+      ∀ᶠ (m : ℕ) in Filter.atTop,
+        ∃ centres,
+          Function.Injective centres ∧
+            ∀ (i : Fin (2 ^ ⌊R * ↑m⌋₊)) (u D : ℕ),
+              u ≤ U →
+                D ≤ Δ →
+                  1 - loss m ≤
+                      ↑(RepairPacking.trimmed centres i (⌊p * ↑m⌋₊ - u) D).card /
+                        ↑(RepairPacking.volume m (⌊p * ↑m⌋₊ - u)) ∧
+                    ↑(RepairPacking.trimmed centres i (⌊p * ↑m⌋₊ - u) D).card /
+                        ↑(RepairPacking.volume m (⌊p * ↑m⌋₊ - u)) ≤
+                      1
+Sweep.eventually_address_margins {b r : ℕ} (_hr : r < b) {a R : ℝ} (ha : 1 < a) (hR : 0 < R)
+  (hrate : R < Repair.sweepRate (Repair.sweepRadius a)) {ε : ℝ} (hε : 0 < ε) :
+  ∀ᶠ (m : ℕ) in Filter.atTop,
+    ∃ centres,
+      let s := ⌊Repair.sweepRadius a * ↑m⌋₊;
+      let d := fun i => Sweep.fromCentres b centres i s r;
+      (∀ (i : Fin (2 ^ ⌊R * ↑m⌋₊)), (d i).Valid r) ∧
+        (∀ (i i' : Fin (2 ^ ⌊R * ↑m⌋₊)), i ≠ i' → Disjoint ((d i).G r) ((d i').G r)) ∧
+          ∀ (i : Fin (2 ^ ⌊R * ↑m⌋₊)),
+            ∀ j ≤ r,
+              ↑((d i).I j).ncard / ↑(d i).S.ncard ≤ Repair.W b j a + ε ∧
+                |↑((d i).F j).ncard / ↑(d i).S.ncard - 2 ^ b * a ^ j / a ^ r| ≤ ε ∧
+                  ↑((d i).G j).ncard / ↑(d i).S.ncard ≤ 2 ^ b * a ^ (r + 2 * j) + ε
+Repair.paper_controlled_toggle {ι : Type} [DecidableEq ι] (t u : ι) (c : List ι) (v : Repair.Bits ι) (htu : t ≠ u)
+  (ht : t ∉ c) (hu : u ∉ c) (hc : c.Nodup) :
+  ∃ main,
+    (∀ g ∈ main, (g.target = t ∨ g.target = u) ∧ ∀ j ∈ g.controls, j = t ∨ j = u ∨ j ∈ c) ∧
+      ∀ (s : Repair.Bits ι),
+        let flank := List.map Repair.flipGate (List.filter (fun i => !v i) c);
+        Repair.run (flank ++ main ++ flank) s = Repair.toggle t (Repair.satisfies c v s) s
+Repair.compile_positive {ι : Type} [DecidableEq ι] (t u : ι) (c : List ι) (htu : t ≠ u) (ht : t ∉ c) (hu : u ∉ c) :
+  ∃ p, (Repair.Implements p t u c fun x => true) ∧ ∀ g ∈ p, g.target = t ∨ g.target = u
+Sweep.tagSwap_damage {m b k l q : ℕ} (a : Sweep.Addr m b) {u v : Sweep.Tag k l q} (h : Sweep.TagEdge u v) :
+  ∃ p,
+    (∀ (x : Repair.Bits (Sweep.Wire m b k l q)),
+        Sweep.observe (Repair.run p x) = (Equiv.swap (a, u) (a, v)) (Sweep.observe x)) ∧
+      ∀ {x y : Repair.Bits (Sweep.Wire m b k l q)} {hits : List (Sweep.Wire m b k l q)},
+        Repair.Trace p x hits y →
+          0 < hits.length →
+            Sweep.gap (Sweep.tagOf x) (Sweep.tagOf y) ≤ hits.length + 1 ∧
+              Sweep.gap (Sweep.addrOf x) (Sweep.addrOf y) ≤ hits.length
+Sweep.doubleSwap_damage {m b k l q : ℕ} {a d : Sweep.Addr m b} {u v : Sweep.Tag k l q} (ha : Sweep.addrDist a d = 1)
+  (ht : Sweep.TagEdge u v) :
+  ∃ p,
+    (∀ (x : Repair.Bits (Sweep.Wire m b k l q)),
+        Sweep.observe (Repair.run p x) = (Equiv.swap (a, u) (d, u) * Equiv.swap (a, v) (d, v)) (Sweep.observe x)) ∧
+      ∀ {x y : Repair.Bits (Sweep.Wire m b k l q)} {hits : List (Sweep.Wire m b k l q)},
+        Repair.Trace p x hits y →
+          0 < hits.length →
+            Sweep.gap (Sweep.tagOf x) (Sweep.tagOf y) ≤ hits.length + 1 ∧
+              (Sweep.gap (Sweep.addrOf x) (Sweep.addrOf y) ≤ hits.length ∨
+                Sweep.gap (Sweep.addrOf x) (Sweep.addrOf y) ≤ hits.length + 1 ∧
+                  ((Sweep.observe x).2 = u ∨ (Sweep.observe x).2 = v) ∧
+                    ((Sweep.observe y).2 = u ∨ (Sweep.observe y).2 = v) ∧ Sweep.gap (Sweep.tagOf x) (Sweep.tagOf y) ≤ 1)
+RepairCircuits.cube_connected.{u_3} {I : Type u_3} [Finite I] [DecidableEq I] (x y : I → Bool) :
+  Relation.ReflTransGen RepairCircuits.CubeEdge x y
+RepairCircuits.isolate_address_swap {A T : Type} [DecidableEq A] [DecidableEq T] {a b : A} {u v w : T} (hab : a ≠ b)
+  (huv : u ≠ v) (huw : u ≠ w) (hvw : v ≠ w) :
+  let P := Equiv.swap (a, u) (b, u) * Equiv.swap (a, v) (b, v);
+  let J := Equiv.swap (a, u) (a, w);
+  J * (P * J * P) * J = Equiv.swap (a, u) (b, u)
+Sweep.implements_tagSwap {m b k l q c : ℕ} (a : Sweep.Addr m b) {u v : Sweep.Tag k l q} (h : Sweep.TagEdge u v) :
+  Sweep.Implements c (Equiv.swap (a, u) (a, v))
+Sweep.implements_doubleSwap {m b k l q c : ℕ} {a d : Sweep.Addr m b} {u v : Sweep.Tag k l q}
+  (ha : Sweep.addrDist a d = 1) (ht : Sweep.TagEdge u v) (hu : RepairMulti.weight u.1 = c)
+  (hv : RepairMulti.weight v.1 = c) : Sweep.Implements c (Equiv.swap (a, u) (d, u) * Equiv.swap (a, v) (d, v))
+FaultLayers.changing_one_level {X : Type} {H : X → X → Prop} {u v : X → ℕ} {P : X → X} {j h : ℕ} {x y : X}
+  (before : FaultLayers.Graded H u) (after : FaultLayers.Graded H v) (change : FaultLayers.OneLevel j u v)
+  (exact_image : ∀ (z : X), v (P z) ≤ u z) (step : h = 0 ∧ y = P x ∨ 0 < h ∧ FaultLayers.Walk H h x y) : v y ≤ u x + h
+Sweep.Shift.grade {m b k l q r j : ℕ} {s t : Sweep.Frame q} {a : Sweep.Data m b} (d : Sweep.Shift r s t) (v : a.Valid r)
+  (hj : j < r) {u u' : Sweep.Frame q} (hu : u = s ∨ u = t) (hu' : u' = s ∨ u' = t) (hh : u.live → u'.live)
+  {x y : Sweep.Point m b k l q} (hx : x ∈ Sweep.region a r u j) (e : Sweep.H s.c x y) : y ∈ Sweep.region a r u' (j + 1)
+Sweep.tick {r k l q lo hi u i : ℕ} (sz : Sweep.Sizes r k l q lo hi) (hu : u < Sweep.D r) (hi' : i < 2 ^ q) :
+  Sweep.Tick r k (Sweep.clk r k q u i) (Sweep.clk r k q u (i + 1))
+Sweep.cleanup {r k l q lo hi : ℕ} (sz : Sweep.Sizes r k l q lo hi) :
+  Sweep.Tick r k (Sweep.last r k q) (Sweep.done r k q)
+Sweep.free_loss_destination_swap {m b k l q r j : ℕ} {s t : Sweep.Frame q} {a : Sweep.Data m b} (sh : Sweep.Shift r s t)
+  (valid : a.Valid r) (hj : j ≤ r) (hl : 8 * r + 12 ≤ l) (hq : 1 ≤ q) (hc : s.c + 1 ≤ k)
+  {src dst : Sweep.Point m b k l q} (hs : src ∈ Sweep.Lost a r s t j) (hd : dst ∈ Sweep.Dst a r s t j) :
+  Sweep.FreeExchanges a r s t j (Equiv.swap src dst)
+Sweep.FreeExchanges.executes {m b k l q r j : ℕ} {s t : Sweep.Frame q} {M : Type} {d : M → Sweep.Data m b}
+  (sh : Sweep.Shift r s t) (f : Sweep.Family d r) (hj : j ≤ r) {i : M} {π : Equiv.Perm (Sweep.Point m b k l q)}
+  (h : Sweep.FreeExchanges (d i) r s t j π) : Sweep.Executes d r s t j π
+Sweep.place_counts {m b k l q r j lo hi : ℕ} {a : Sweep.Data m b} {s t : Sweep.Frame q} (d : Sweep.Shift r s t)
+  (v : a.Valid r) (hj : j ≤ r) (sz : Sweep.Sizes r k l q lo hi)
+  (hnear : ∀ (z : RepairPacking.Word q), k / 2 ≤ s.p z + 2 * Sweep.T r q ∧ s.c ≤ k / 2 + 2 * Sweep.T r q)
+  (hwidth : ∀ (z : RepairPacking.Word q), s.c ≤ s.p z + Sweep.D r)
+  (hmany : (t.live → 2 ^ q - 1 ≤ {z | t.p z = s.p z + 1}.ncard) ∧ (¬t.live → 2 ^ q ≤ {z | t.p z = s.p z + 1}.ncard)) :
+  (t.live →
+      (Sweep.Lost a r s t j).ncard ≤
+          hi * (2 ^ l * 2 ^ q * (a.I j).ncard + (Sweep.special l j).ncard * 2 ^ q * (a.G j).ncard) ∧
+        lo * (2 ^ l - (Sweep.special l j).ncard) * (2 ^ q - 1) * (a.F j).ncard ≤ (Sweep.Dst a r s t j).ncard) ∧
+    (¬t.live →
+      (Sweep.Lost a r s t j).ncard ≤ hi * Sweep.J r * (Sweep.special l j).ncard * 2 ^ q * (a.G j).ncard ∧
+        lo * (2 ^ l - (Sweep.special l j).ncard) * 2 ^ q * (a.F j).ncard ≤ (Sweep.Dst a r s t j).ncard)
+Repair.paper_finite_one_hit {m k N : ℕ} (hk : 2 ≤ k) (S B : Fin N → Finset (RepairPacking.Word m))
+  (nonempty : ∀ (i : Fin N), (B i).Nonempty)
+  (outer : ∀ (i : Fin N), RepairOne.Regions.connected RepairCircuits.CubeEdge ↑(S i))
+  (inner : ∀ (i : Fin N), RepairPacking.neighbourhood (B i) 1 ⊆ S i)
+  (apart : ∀ (i j : Fin N), i ≠ j → ∀ x ∈ S i, ∀ y ∈ S j, 5 ≤ RepairPacking.dist x y)
+  (outside : (⋃ i, ↑(B i))ᶜ.Nonempty ∧ RepairOne.Regions.connected RepairCircuits.CubeEdge (⋃ i, ↑(B i))ᶜ)
+  (roomI : ∀ (i : Fin N), (S i).card * 2 ^ k ≤ 2 * (2 ^ k - 2) * (B i).card)
+  (roomII :
+    ∀ (i : Fin N),
+      (RepairPacking.neighbourhood (S i) 1).card * 2 ^ k + (2 ^ k - 2) * (S i).card +
+            2 * (RepairPacking.neighbourhood (S i) 2).card +
+          2 * (B i).card * 2 ^ k ≤
+        4 * (S i).card * 2 ^ k) :
+  Repair.FixedReaderStore (m + k + 3) 2 1 N
+Repair.readable_at_known_cut {D F M : Type} [DecidableEq D] [DecidableEq F] {r : ℕ} {p : ℕ → Repair.Gates (D ⊕ F)}
+  (h : Repair.Readable D F M r p) :
+  ∃ encode decode,
+    ∀ (i : M) (round cut : ℕ) (y : Repair.Bits (D ⊕ F)),
+      Repair.ReachesCut p r (encode i) round cut y → decode round cut y = some i
+Repair.readableFixed_at_cut {D F M : Type} [DecidableEq D] [DecidableEq F] {r : ℕ} {p : Repair.Gates (D ⊕ F)}
+  (h : Repair.ReadableFixed D F M r p) :
+  ∃ encode decode,
+    ∀ (i : M) (round cut : ℕ) (y : Repair.Bits (D ⊕ F)),
+      Repair.ReachesCut (fun x => p) r (encode i) round cut y → decode cut y = some i
+Repair.readableFixed_of_supports {D F M : Type} [DecidableEq D] [DecidableEq F] {r : ℕ} {p : Repair.Gates (D ⊕ F)}
+  (S : M → Set (Repair.Bits D)) (hne : ∀ (i : M), (S i).Nonempty) (hsep : Pairwise fun i j => Disjoint (S i) (S j))
+  (hclose :
+    ∀ (i : M),
+      ∀ x ∈ S i,
+        ∀ (hits : List (D ⊕ F)) (y : Repair.Bits (D ⊕ F)),
+          hits.length ≤ r → Repair.Trace p (Repair.start x) hits y → Repair.retain y ∈ S i) :
+  Repair.ReadableFixed D F M r p
+'Repair.paper_exact_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.FixedReaderStore.toFixedStore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.sweep_achievable_with_fixed_reader' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.maxMessages_eq_one_of_flags_le_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sweep.Family.readable_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.least_positive_limit_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.stores_iff_readable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.Stores.common_support_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.firstCut_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.eventually_minNeighbourhood_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.neighbourhood_scaled_up_to' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.first_cut_limsup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RepairPacking.simultaneous_trimming' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sweep.eventually_address_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.paper_controlled_toggle' depends on axioms: [propext, Quot.sound]
+'Repair.compile_positive' depends on axioms: [propext, Quot.sound]
+'Sweep.tagSwap_damage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sweep.doubleSwap_damage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RepairCircuits.cube_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RepairCircuits.isolate_address_swap' depends on axioms: [propext, Quot.sound]
+'Sweep.implements_tagSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sweep.implements_doubleSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FaultLayers.changing_one_level' depends on axioms: [propext, Quot.sound]
+'Sweep.Shift.grade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sweep.tick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sweep.cleanup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sweep.free_loss_destination_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sweep.FreeExchanges.executes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sweep.place_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.paper_finite_one_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.readable_at_known_cut' depends on axioms: [propext]
+'Repair.readableFixed_at_cut' depends on axioms: [propext]
+'Repair.readableFixed_of_supports' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SweepProofs.lean output (statements and axiom dependencies):
+
+Repair.sweepAlpha_spec {b r : ℕ} (hr : 0 < r) (hb : r < b) :
+  1 < Repair.sweepAlpha b r ∧ Repair.W b r (Repair.sweepAlpha b r) = 2 ^ b
+Repair.sweepAlpha_unique {b r : ℕ} (hr : 0 < r) (hb : r < b) {a : ℝ} (ha : 1 < a) (he : Repair.W b r a = 2 ^ b) :
+  a = Repair.sweepAlpha b r
+Repair.eventually_rate_lt_sweepCapacity_add {b r : ℕ} (hr : 0 < r) (hb : r < b) (ε : ℝ) (hε : 0 < ε) :
+  ∀ᶠ (n : ℕ) in Filter.atTop, ∀ (M : ℕ), Repair.CanStore n b r M → Repair.rate n M < Repair.sweepCapacity b r + ε
+Repair.sweep_achievable {b r : ℕ} (hr : 0 < r) (hb : r < b) (ε : ℝ) (hε : 0 < ε) :
+  ∀ᶠ (n : ℕ) in Filter.atTop, ∃ M, Repair.FixedStore n b r M ∧ Repair.sweepCapacity b r - ε < Repair.rate n M
+Repair.sweep_exact_capacity {b r : ℕ} (hr : 0 < r) (hb : r < b) :
+  Filter.Tendsto (fun n => Repair.rate n (Repair.maxMessages n b r)) Filter.atTop (nhds (Repair.sweepCapacity b r))
+Repair.all_reset_capacity {r : ℕ} (b : ℕ) (hr : 0 < r) :
+  Filter.Tendsto (fun n => Repair.rate n (Repair.maxMessages n b r)) Filter.atTop
+    (nhds (if r < b then Repair.sweepCapacity b r else 0))
+Repair.sweep_two_one : Repair.sweepCapacity 2 1 = Repair.capacity
+Repair.sweep_three_two_root : Repair.sweepAlpha 3 2 = (√29 - 3) / 2
+Repair.exact_three_two :
+  Filter.Tendsto (fun n => Repair.rate n (Repair.maxMessages n 3 2)) Filter.atTop
+    (nhds (Repair.sweepRate (1 / (1 + (√29 - 3) / 2))))
+Sweep.Family.circuit {m b k l q lo hi r N : ℕ} {d : Fin N → Sweep.Data m b} (f : Sweep.Family d r)
+  (sz : Sweep.Sizes r k l q lo hi) (room : ∀ (i : Fin N), (d i).Room r k l q lo hi) :
+  Repair.FixedStore (m + (b + k + l + q + 1)) b r N
+'Repair.sweepAlpha_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.sweepAlpha_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.eventually_rate_lt_sweepCapacity_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.sweep_achievable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.sweep_exact_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.all_reset_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.sweep_two_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.sweep_three_two_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.exact_three_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sweep.Family.circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.exact_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.achievable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.reset_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.CanStore.le_one_of_flags_le_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.Witness.thirty_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.stores_iff_readable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RepairProofs.lean output (statements and axiom dependencies):
+
+Repair.exact_capacity :
+  Filter.Tendsto (fun n => Repair.rate n (Repair.maxMessages n 2 1)) Filter.atTop (nhds Repair.capacity)
+Repair.achievable (ε : ℝ) (hε : 0 < ε) :
+  ∀ᶠ (n : ℕ) in Filter.atTop, ∃ M, Repair.FixedStore n 2 1 M ∧ Repair.capacity - ε < Repair.rate n M
+Repair.reset_threshold (b r : ℕ) (hr : 1 ≤ r) : Repair.PositiveRate b r ↔ r < b
+Repair.CanStore.le_one_of_flags_le_budget {n b r M : ℕ} (h : Repair.CanStore n b r M) (h1 : 1 ≤ r) (hb : b ≤ r) : M ≤ 1
+Repair.Witness.thirty_two : Repair.FixedStore 32 2 1 2
+Repair.stores_iff_readable {D F M : Type} [DecidableEq D] [DecidableEq F] {r : ℕ} {p : ℕ → Repair.Gates (D ⊕ F)} :
+  Repair.Stores D F M r p ↔ Repair.Readable D F M r p
+'Repair.exact_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.achievable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.reset_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.CanStore.le_one_of_flags_le_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.Witness.thirty_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.stores_iff_readable' depends on axioms: [propext, Classical.choice, Quot.sound]
+

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "This is the formal proof for a paper. Please cite the paper by its DOI."
+type: software
+title: "The Price of Repair: the Lean 4 proofs"
+authors:
+  - family-names: Bartlett
+    given-names: Chris
+    orcid: "https://orcid.org/0009-0001-3323-0131"
+license: MIT
+repository-code: "https://github.com/BartlettCJ/price-of-repair-lean"
+keywords:
+  - Lean 4
+  - formal verification
+  - reversible circuits
+  - memory capacity
+  - Hamming cube
+preferred-citation:
+  type: article
+  title: "The Price of Repair: Exact Capacity of Reversible Memories under Repeated Faults"
+  authors:
+    - family-names: Bartlett
+      given-names: Chris
+      orcid: "https://orcid.org/0009-0001-3323-0131"
+  version: "1.025"
+  year: 2026
+  month: 12
+  doi: "10.5281/zenodo.25148860"
+  url: "https://doi.org/10.5281/zenodo.25148860"
