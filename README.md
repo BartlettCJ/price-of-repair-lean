@@ -4,7 +4,7 @@
 
 This repository is the formal proof that accompanies the paper
 
-> Chris Bartlett, *The Price of Repair: Exact Capacity of Reversible Memories under Repeated Faults*, working paper, version 1.026, 14 December 2026.
+> Chris Bartlett, *The Price of Repair: Exact Capacity of Reversible Memories under Repeated Faults*, working paper, version 1.027, 14 December 2026.
 > DOI [10.5281/zenodo.25148860](https://doi.org/10.5281/zenodo.25148860).
 
 Eighteen of the paper's twenty-one numbered results are proved here, fifteen as stated and three in an equivalent form; the other three have written proofs in the paper. The files are the `lean/` folder of the archive on the paper's Zenodo record. This README is the
