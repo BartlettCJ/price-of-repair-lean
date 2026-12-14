@@ -21,7 +21,7 @@ preferred-citation:
     - family-names: Bartlett
       given-names: Chris
       orcid: "https://orcid.org/0009-0001-3323-0131"
-  version: "1.027"
+  version: "1.028"
   year: 2026
   month: 12
   doi: "10.5281/zenodo.25148860"
